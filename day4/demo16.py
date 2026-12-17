@@ -1,6 +1,4 @@
 
-
-
 n=int(input("enter the number :"))
 def fact(n):
     i=1
