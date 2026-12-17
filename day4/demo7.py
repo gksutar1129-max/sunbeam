@@ -1,12 +1,15 @@
 num=int(input(f"enter the number: "))
 def squre(num):
-    res= num **2
-    print(f"res={res}")
+    return num **2
+    
+res=squre(num)
+print(f"squre of {num}={res}")
 
 def cube(num):
-    res= num **3
-   
-    print(f"res={res}")
+    return num **3
+        
+res=cube(num)
+print(f"cube of {num}={res}")
 squre(num)
 cube(num)
 
