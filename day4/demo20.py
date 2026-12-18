@@ -4,7 +4,7 @@ for i in range(n):
     num=int(input(f"enter the number:"))
     number.append(num)
 
-total =0
+    total =0
 for num in number:
     if num %2==0:
         total=total+num
