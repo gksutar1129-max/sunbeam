@@ -4,11 +4,11 @@ def fun1():
     for i in range(n):
        num1=int(input("enter the number:"))
        number.append(num1)
-       count=0
+       even=0
     for num1 in number:
         if num1 % 2==0:
-            count=count+1
+            even=even+1
     print(f"list: {number}")         
-    print(f"number of count ={count}")
+    print(f"number of even  count ={even}")
 fun1()
     
