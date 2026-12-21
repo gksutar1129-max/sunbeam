@@ -14,6 +14,7 @@ def fun():
     print(f"list 2 = {list2}") 
 
     list3=[]
+    
     for i in list1:
         list3.append(i)
     for i in list2:

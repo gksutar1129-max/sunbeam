@@ -5,8 +5,9 @@ def fun():
         num=int(input("enter the elements :"))
         list.append(num)
     print(f"list : {list}") 
+    
     list.sort()
     list.reverse()  
     print(f"sorted elements : {list}")
-    print(f"secand largest number in list ={list[1]}")
+    print(f"second largest number in list ={list[1]}")
 fun()    

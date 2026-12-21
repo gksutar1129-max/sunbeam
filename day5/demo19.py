@@ -5,6 +5,7 @@ def fun():
         num=int(input("enter the elements : "))
         list.append(num)
     print(f"list : {list}") 
+    
     list.sort()
     print(f"sorted list : {list}")  
 fun()     

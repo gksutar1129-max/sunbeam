@@ -1,4 +1,3 @@
-
 def fun1():
     number=[]
     n=int(input("how many number in list:"))
