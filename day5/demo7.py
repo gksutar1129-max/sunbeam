@@ -8,5 +8,5 @@ for i in range(n):
         if num1 % 2==1:
             count=count+1
 print(f"list: {number}")            
-print(f"number of count ={count}")
+print(f"number of  odd count ={count}")
     
