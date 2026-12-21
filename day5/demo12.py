@@ -5,6 +5,7 @@ def fun1():
         num=int(input("enter the number :"))
         number.append(num)
     print("list:{list}")
+    
     list10=[]
     for i in number:
         if i>=10:

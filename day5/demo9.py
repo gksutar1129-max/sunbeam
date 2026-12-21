@@ -6,7 +6,9 @@ def fun():
     num1=int(input("enter the number:"))
     number.append(num1)
    print(f"list:={number}")
+
    a=int(input("enter the search number : "))
+   
    for num1 in number:
       if num1==a:
         found=True

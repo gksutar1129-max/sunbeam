@@ -5,7 +5,7 @@ def fun1():
     for i in number:
       if i <small:
        small=i
-    print(f"smallest={small}") 
+    print(f"smallest elements in list ={small}") 
     
 fun1()
 

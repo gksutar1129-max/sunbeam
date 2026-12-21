@@ -6,6 +6,7 @@ def fun():
         number.append(num1)
     print(f"list: ={number}") 
     a=int(input("enter the number : ")) 
+    
     count=0 
     for num1 in number:
         if a==num1:
