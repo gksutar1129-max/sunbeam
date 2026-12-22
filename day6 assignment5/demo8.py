@@ -5,5 +5,7 @@ def fun():
     print(f"first elemenets in tuple ={tuple[0]}")
     print(f"last elemenets in tuple ={tuple[-1]}")
     print(f"tuple in reverse order ={tuple[::-1]}")
+    print(f"length of tuple ={len(tuple)}")
+    
 
 fun()    
