@@ -1,3 +1,4 @@
+#Given a list of prices, use map() to apply a 10% discount
 def fun():
     price = [100,200,300,400,500,600,700,800,900]
     print(f"list:{price}")
