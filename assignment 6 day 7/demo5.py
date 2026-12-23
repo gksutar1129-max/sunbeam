@@ -1,3 +1,5 @@
+#Use map() to find the length of each string in a list of names.
+
 def fun():
     list1=["gayatri","tanvi","trupti","maithili"]
     print(f"list:{list}")
