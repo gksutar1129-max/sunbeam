@@ -17,6 +17,8 @@ class person:
     def print_details(self):
         print(f"name : {self._name}")    
         self._address.print_details()
-a1=Address("ichalkaranji","kolhapur")   
+
+a1=Address("ichalkaranji","kolhapur")  
+ 
 p1=person("gayatri",a1)     
 p1.print_details()
