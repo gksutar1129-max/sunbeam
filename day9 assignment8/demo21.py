@@ -1,21 +1,25 @@
-import mysql.connector
 
+import mysql.connector
 connection = mysql.connector.connect(
-    host = "localhost",
+    host = "127.0.0.1",
     port = 3306,
     user = "root",
     password = "abcd",
-    database = "iot_db"
+    database = "student"
 )
-id = int(input("Enter the id :"))
-temprature = input("Enter the temp :")
-humidity = input("Enter the humidity :")
-gas_value = input("Enter the gas value :")
-
-
-query = f"INSERT INTO sensor_data VALUES({id},{id},'{temprature}','{temprature}',{humidity},{humidity},{gas_value},{gas_value});"
-
-c1=connection.cursor()
+roll_no = int(input("Enter the roll no :"))
+name = input("Enter the name :")
+email = input("Enter the email :")
+course = input("Enter the course :")
+query = f"INSERT INTO students VALUES({roll_no},'{name}','{email}','{course}');"
+c1 = connection.cursor()
 c1.execute(query)
+connection.commit()
+
+print(f"Data written")
+
+# close the cursor
 c1.close()
+
+# close the connection with mysql server
 c1.close()
