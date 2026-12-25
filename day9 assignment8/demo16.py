@@ -1,9 +1,9 @@
 #Given a list of strings, use filter() to keep only strings with length greater than 4.
 def fun():
     list1 =[]
-    n=int(input("enter how many names in list :"))
+    n=int(input("enter how many num in list :"))
     for i in range (n):
-                name=str(input("enter the name  : "))     
+                name=str(input("enter the numbers  : "))     
                 list1.append(name)
     print(f"--"*20)
     gr_4=lambda n : len(n)>4
