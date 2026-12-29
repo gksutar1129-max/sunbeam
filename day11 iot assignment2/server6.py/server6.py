@@ -48,6 +48,18 @@ def delete_data():
     execute_query(query)
     return f" data with id {sensor_id} deleted successfully"
 
+
+
+@srv.get('/thresholddata')
+def check_threshold():
+    moiture_level=request.form.get('moiture_level')
+    query= f"select *from soil_moiture where moiture_level <{moiture_level};" 
+    data= execute_select_query(query)
+    print(f"record below threshold level: ")
+    for i in data:
+       print(i)
+    return f" threshold values : "            
+
 if __name__ =='__main__':
    srv.run(host="127.0.0.1",port=4000,debug=True)
     
