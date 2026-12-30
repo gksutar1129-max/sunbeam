@@ -35,7 +35,8 @@ def change_data():
     sensor_id=request.form.get('sensor_id')
     moiture_level=request.form.get('moiture_level')
     query=f"update soil_moiture set moiture_level='{moiture_level}' where sensor_id='{sensor_id}';"
-    
+
+
     execute_query(query)
     return f"updated data with id {sensor_id} is updated...!! : "
 
